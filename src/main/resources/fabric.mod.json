@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "lozen",
+  "version": "${version}",
+  "name": "Lozen Client",
+  "description": "A lightweight PvP HUD and FPS display for Minecraft 1.21.11.",
+  "authors": ["Lozen"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.lozen.client.LozenClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
